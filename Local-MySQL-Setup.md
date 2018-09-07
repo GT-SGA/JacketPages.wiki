@@ -22,6 +22,9 @@ mysql -u root
 2. Follow the rest of the instructions given for Windows setup.
 
 ### Troubleshooting
+NOTE: Unless another user was created in setup process, username will always be root
+* When starting MySQL in JS mode, if a 'cannot connect to server' error happens
+    1. In MySQL shell, `\connect username@localhost'
 * If you get an error saying `Authentication plugin 'caching_sha2_password' cannot be loaded`: 
     1. In MySQL Workbench `ALTER USER 'username'@'localhost' IDENTIFIED WITH mysql_native_password;`
     2. If that doesnt work `ALTER USER 'username' IDENTIFIED WITH mysql_native_password`
