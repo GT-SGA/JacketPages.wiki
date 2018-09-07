@@ -2,7 +2,7 @@
 1. [Download](https://dev.mysql.com/downloads/file/?id=476476)
     * Make sure MySQL shell is being installed too
 2. [This is the dump of the jacketpages_dev database](https://drive.google.com/open?id=1KzrzMcBfFQ9dXdudaBUc6rV2vuFdp5N8))
-3. Open MySQL command line prompt 
+3. Open MySQL shell and in SQL mode:
 ```
 create database jpdev; 
 use jpdev; 
