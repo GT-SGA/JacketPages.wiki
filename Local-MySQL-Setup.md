@@ -31,5 +31,5 @@ NOTE: Unless another user was created in setup process, username will always be 
     2. If that doesnt work `ALTER USER 'username' IDENTIFIED WITH mysql_native_password`
     3. Then you should be able to connect with node.js using the root credentials you created during setup
 * If `npm start` fails because of `Client does not support authentication protocol requested by server; consider upgrading MySQL client`:
-    1. In MySQL Workbench: ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY “password”;
+    1. In MySQL Workbench: ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
     2. Try statements above
